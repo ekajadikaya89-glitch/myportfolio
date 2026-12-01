@@ -78,9 +78,9 @@ export const en = {
     regionLabel: 'Verified career and recognition highlights',
     items: [
       {
-        label: 'Active Role',
+        label: 'Recent Role',
         value: 'Snoba Indonesia',
-        meta: 'Dec 2025 - Present · Remote',
+        meta: 'Dec 2025 - Nov 2026 · Remote',
         href: '/experience',
       },
       {

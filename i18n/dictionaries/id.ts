@@ -80,9 +80,9 @@ export const id: Dictionary = {
     regionLabel: 'Sorotan karier dan pencapaian terverifikasi',
     items: [
       {
-        label: 'Peran Aktif',
+        label: 'Peran Terbaru',
         value: 'Snoba Indonesia',
-        meta: 'Des 2025 - Sekarang · Remote',
+        meta: 'Des 2025 - Nov 2026 · Remote',
         href: '/experience',
       },
       {

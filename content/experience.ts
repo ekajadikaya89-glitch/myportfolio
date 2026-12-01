@@ -13,7 +13,7 @@ export const experience: ExperienceEntry[] = [
       id: 'Information Technology Programmer (Kontrak, Remote)',
     },
     organization: 'Snoba Indonesia',
-    period: 'Dec 2025 - Present',
+    period: 'Dec 2025 - Nov 2026',
     summary: {
       en: 'End-to-end development of web and mobile business applications using Laravel and Flutter, from requirements and data modeling to deployment and ongoing maintenance.',
       id: 'Pengembangan menyeluruh aplikasi bisnis web dan mobile menggunakan Laravel dan Flutter, mulai dari kebutuhan dan pemodelan data hingga deployment dan pemeliharaan berkelanjutan.',

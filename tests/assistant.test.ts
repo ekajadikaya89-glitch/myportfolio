@@ -45,7 +45,7 @@ describe('portfolio assistant guardrails and grounded retrieval', () => {
     assert.ok(ids.includes('experience:imp-studio'))
     assert.ok(ids.includes('experience:gamelab-indonesia'))
     const snoba = chunks.find((c) => c.id === 'experience:snoba')
-    assert.ok(snoba?.title.includes('Dec 2025 - Present'))
+    assert.ok(snoba?.title.includes('Dec 2025 - Nov 2026'))
   })
 
   it('returns an honest out-of-scope response when no chunks match', () => {
